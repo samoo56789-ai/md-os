@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { -webkit-font-smoothing: antialiased; }
+
+@layer components {
+  .card { @apply rounded-xl border border-slate-200 bg-white p-4; }
+  .label { @apply text-[11px] font-medium text-slate-500; }
+  .stat { @apply text-2xl font-semibold tabular-nums text-slate-900; }
+  .inp { @apply w-full rounded-md border border-slate-300 px-2 py-1.5 text-sm
+         tabular-nums outline-none focus:border-slate-900 focus:ring-1 focus:ring-slate-900; }
+  .btn { @apply rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm
+         font-medium text-slate-700 hover:bg-slate-50 active:scale-[.98]; }
+  .btn-primary { @apply rounded-md bg-slate-900 px-3 py-1.5 text-sm font-medium
+         text-white hover:bg-slate-700 active:scale-[.98]; }
+  .th { @apply whitespace-nowrap px-2 py-2 text-left text-[11px] font-semibold
+        uppercase tracking-wide text-slate-500; }
+  .td { @apply whitespace-nowrap px-2 py-1.5 text-sm tabular-nums text-slate-800; }
+}
