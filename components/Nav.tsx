@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 const TABS = [
   { href: "/", label: "대시보드" },
   { href: "/products", label: "원가표" },
+  { href: "/promotions", label: "기획전" },
   { href: "/simulator", label: "행사 시뮬레이터" },
   { href: "/ads", label: "광고 증액 판단기" },
   { href: "/settings", label: "설정" },
